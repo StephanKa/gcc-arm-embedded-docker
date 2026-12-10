@@ -42,6 +42,12 @@ docker run --rm -u $(id -u):$(id -g) -v `pwd`/example:/builds gcc-arm-embedded c
 
 ## Tag
 
+### 16.2.Rel1
+`arm-gnu-toolchain-16.2.rel1-x86_64-arm-none-eabi.tar.xz`
+* GCC 16.2
+* Linux x86_64 Tarball
+* SHA256: 1d5335acd8f4174f7bade99840a136b6996e5c6156147d41356939dc4d13c2d2
+
 ### 15.2.Rel1 (December 17, 2025)
 `arm-gnu-toolchain-15.2.rel1-x86_64-arm-none-eabi.tar.xz`
 * GCC 15.2

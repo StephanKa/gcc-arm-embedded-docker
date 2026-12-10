@@ -192,3 +192,7 @@ All packages below are installed in the shared **base image** (`base/Dockerfile`
 * gdb-multiarch
 * openocd
 * stlink-tools
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for instructions on adding a toolchain release.
